@@ -1,0 +1,17 @@
+{
+  "project_name": "FinSent Alpha",
+  "start_date": "2023-01-01",
+  "end_date": "2024-12-31",
+  "market_ticker": "SPY",
+  "target_horizons": [1, 5],
+  "market_close_hour_utc": 21,
+  "transaction_cost_bps": 10,
+  "top_quantile": 0.2,
+  "random_seed": 42,
+  "raw_dir": "data/raw",
+  "processed_dir": "data/processed",
+  "feature_dir": "data/features",
+  "report_dir": "reports",
+  "figure_dir": "reports/figures"
+}
+

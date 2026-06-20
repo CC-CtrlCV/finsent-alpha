@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.matplotlib-cache/
+.streamlit/
+.vscode/
+.venv/
+venv/
+*.log
+.DS_Store
+Thumbs.db
